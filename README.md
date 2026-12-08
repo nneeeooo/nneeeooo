@@ -1,62 +1,39 @@
-<div align="center">
+# Andrii Lytvyn: Marketing Motion Designer & AI Video Ads Creator
 
-# Andrii Lytvyn
+**Motion designer from Lviv, Ukraine, making performance video ads with After Effects and generative AI.**
+Computer Science & AI graduate who builds his own automation tools.
 
-<a href="https://andriilytvyn.pp.ua">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=FF4D2E&center=true&vCenter=true&width=680&lines=Marketing+Motion+Designer+%C2%B7+AI+Video+Ads;100%2B+ads+shipped+in+7+months;Seedance+%C2%B7+Kling+%C2%B7+Veo+%C2%B7+ElevenLabs;CS+%26+AI+grad+who+ships+code+too;Claude+Code+edits+my+videos" alt="Marketing Motion Designer · AI Video Ads" />
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-andriilytvyn.pp.ua-24292f?style=flat-square)](https://andriilytvyn.pp.ua)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-andrii--lytvyn--profile-24292f?style=flat-square)](https://www.linkedin.com/in/andrii-lytvyn-profile)
+[![Email](https://img.shields.io/badge/Email-lytvyn.andrii.contact%40gmail.com-24292f?style=flat-square)](mailto:lytvyn.andrii.contact@gmail.com)
+![Location](https://img.shields.io/badge/Lviv%2C_Ukraine-Remote-24292f?style=flat-square)
 
-<a href="https://andriilytvyn.pp.ua"><img src="https://img.shields.io/badge/Portfolio-andriilytvyn.pp.ua-FF4D2E?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/andrii-lytvyn-profile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:lytvyn.andrii.contact@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-111111?style=for-the-badge" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Lviv%2C_Ukraine-Remote-FFD500?style=for-the-badge&labelColor=0057B7" alt="Lviv, Ukraine · Remote" />
+## What I do
 
-</div>
+- **Performance video ads for Meta:** hooks, UGC-style creatives, motion design and sound design for a health & wellness subscription app at Leaply (SKELAR). 100+ video and static ads shipped in 7 months.
+- **AI video production:** consistent characters across scenes with Seedance, Kling, Veo, Higgsfield, Nano Banana and ElevenLabs voice and lip-sync.
+- **Video localization:** ads localized into 9 languages for the Americas, Europe and Asia. Before that, 50+ videos a month in 20+ languages at devabit.
+- **Workflow automation:** agentic video editing with Claude Code, custom plugins, and a C# Word add-in that cut document prep time by about 30%.
 
----
+## Experience
 
-### 🎬 Creative brain, engineer hands
+- **Marketing Motion Designer**, Leaply (SKELAR), 2026 – now
+- **Video Localization & DTP Engineer**, devabit, 2024 – 2026
+- **Prepress Graphic Designer**, Placard, 2023 – 2024
+- **BSc Computer Science, Artificial Intelligence**, Lviv Polytechnic National University, 2020 – 2024
 
-I make performance video ads that stop the scroll, and I build the tools that make them faster.
-CS & AI grad turned motion designer: I hook, cut, animate and localize in After Effects, and automate the rest.
+## Skills
 
-<table>
-  <tr>
-    <td align="center"><h2>100+</h2>ads shipped<br/>in 7 months</td>
-    <td align="center"><h2>9</h2>languages<br/>per ad</td>
-    <td align="center"><h2>50+</h2>videos a month<br/>in 20+ languages</td>
-    <td align="center"><h2>−30%</h2>prep time with<br/>my own Word add-in</td>
-  </tr>
-</table>
+<img src="https://skillicons.dev/icons?i=ae,pr,ps,ai,figma,ts,react,nextjs,rust,go,cs&perline=11" height="36" alt="After Effects, Premiere Pro, Photoshop, Illustrator, Figma, TypeScript, React, Next.js, Rust, Go, C#" />
 
-### ⚡ Now
+- **Motion & design:** Adobe After Effects, Premiere Pro, Photoshop, Illustrator, InDesign, Figma, CorelDRAW
+- **AI video:** Seedance, Kling, Veo, Higgsfield, Nano Banana, ElevenLabs, prompt engineering
+- **Code & automation:** Claude Code, TypeScript, React, Next.js, Rust, Go, C#
 
-- 🎯 **Marketing Motion Designer at Leaply (SKELAR):** performance ads for a health & wellness subscription app on Meta.
-- 🤖 **AI video pipeline:** consistent characters across scenes with Seedance, Kling, Veo and ElevenLabs.
-- 🛠️ **Agentic editing:** Claude Code cuts, syncs and versions my videos through custom plugins.
+## Open-source projects
 
-**Before:** Video Localization & DTP Engineer at devabit · Prepress Designer at Placard · BSc CS & AI, Lviv Polytechnic
-
-### 🧰 Toolkit
-
-<img src="https://skillicons.dev/icons?i=ae,pr,ps,ai,figma&theme=dark" alt="After Effects, Premiere Pro, Photoshop, Illustrator, Figma" />
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,rust,go,cs&theme=dark" alt="TypeScript, React, Next.js, Rust, Go, C#" />
-<br/>
-<img src="https://img.shields.io/badge/Seedance-FF4D2E?style=flat-square" alt="Seedance" />
-<img src="https://img.shields.io/badge/Kling-FF4D2E?style=flat-square" alt="Kling" />
-<img src="https://img.shields.io/badge/Veo-FF4D2E?style=flat-square" alt="Veo" />
-<img src="https://img.shields.io/badge/Higgsfield-FF4D2E?style=flat-square" alt="Higgsfield" />
-<img src="https://img.shields.io/badge/Nano_Banana-FF4D2E?style=flat-square" alt="Nano Banana" />
-<img src="https://img.shields.io/badge/ElevenLabs-FF4D2E?style=flat-square" alt="ElevenLabs" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-
-### 🔨 Built
-
-| Project | What it does | Stack |
-|---|---|---|
-| [andriilytvyn-website](https://github.com/nneeeooo/andriilytvyn-website) | Portfolio of ad creatives, AI video and side projects, from a headless CMS | TypeScript |
-| [spaghetti-word](https://github.com/nneeeooo/spaghetti-word) | Word add-in that cleans messy client files for translation in one click | C# |
-| [telegram-lviv-air-raid-bot](https://github.com/nneeeooo/telegram-lviv-air-raid-bot) | Air raid alerts for Lviv districts, with rendered maps | Rust |
-| [telegram-lviv-power-schedule-bot](https://github.com/nneeeooo/telegram-lviv-power-schedule-bot) | Tracks Lviv power outage schedules | Rust |
-| [go-finance-manager](https://github.com/nneeeooo/go-finance-manager) | Personal finance API and web UI | Go |
+- [andriilytvyn-website](https://github.com/nneeeooo/andriilytvyn-website): motion design portfolio site with a headless CMS (TypeScript)
+- [spaghetti-word](https://github.com/nneeeooo/spaghetti-word): Word add-in that cleans client documents for translation and DTP (C#)
+- [telegram-lviv-air-raid-bot](https://github.com/nneeeooo/telegram-lviv-air-raid-bot): Lviv air raid alerts with rendered maps (Rust)
+- [telegram-lviv-power-schedule-bot](https://github.com/nneeeooo/telegram-lviv-power-schedule-bot): Lviv power outage schedule tracker (Rust)
+- [go-finance-manager](https://github.com/nneeeooo/go-finance-manager): personal finance API and web UI (Go)
