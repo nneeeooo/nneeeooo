@@ -24,11 +24,11 @@ Computer Science & AI graduate who builds his own automation tools.
 
 ## Skills
 
-<img src="https://skillicons.dev/icons?i=ae,pr,ps,ai,figma,ts,react,nextjs,rust,go,cs&perline=11" height="36" alt="After Effects, Premiere Pro, Photoshop, Illustrator, Figma, TypeScript, React, Next.js, Rust, Go, C#" />
+<img src="https://skillicons.dev/icons?i=ae,pr,ps,ai,figma,ts,react,nextjs,go,cs&perline=10" height="36" alt="After Effects, Premiere Pro, Photoshop, Illustrator, Figma, TypeScript, React, Next.js, Go, C#" />
 
 - **Motion & design:** Adobe After Effects, Premiere Pro, Photoshop, Illustrator, InDesign, Figma, CorelDRAW
 - **AI video:** Seedance, Kling, Veo, Higgsfield, Nano Banana, ElevenLabs, prompt engineering
-- **Code & automation:** Claude Code, TypeScript, React, Next.js, Rust, Go, C#
+- **Code & automation:** Claude Code, TypeScript, React, Next.js, Go, C#
 
 ## Open-source projects
 
